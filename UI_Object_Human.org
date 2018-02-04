@@ -37,7 +37,7 @@
 
 Пример фрагмента командного файла, описывающего объекты HUMAN
 #+BEGIN_EXAMPLE 
-body cr man1 cube
-body cr man2 cube
-body cr man3 cone
+human cr man1 cube
+human cr man2 cube
+human cr man3 cone
 #+END_EXAMPLE

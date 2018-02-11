@@ -27,6 +27,10 @@
 | BASE> {Имя} | Задает клавиатурное управление положением базовой точки объекта |
 | BASE>> {Имя} | Задает клавиатурное управление положением базовой точки объекта |
 
+*COLOR* (сокращенное - C) - Установить цвет отображения объекта
+|COLOR {имя} {название цвета}|Установить цвет по названию: RED, GREEN, BLUE|
+|COLOR {имя} {R-индекс}:{G-индекс}:{B-индекс}|Установить цвет по RGB-компонентам|
+
 ** Диалог создания объекта
 
 [[https://github.com/oldmadjackal/M6_emi_stand/blob/master/Doc/Wiki/UI_Object_Body_1.png]]
@@ -40,4 +44,6 @@
 human cr man1 cube
 human cr man2 cube
 human cr man3 cone
+
+man2 color green
 #+END_EXAMPLE

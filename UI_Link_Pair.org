@@ -1,0 +1,55 @@
+* Связь PAIR.
+
+Связь PAIR предназначена для моделирования равновесной или неравновесной двунаправленной связи между объектами-людьми : друзья, супруги, родители/дети, начальник/подчинённый. Можно задать набор видов (категорий) и в последующем использовать предустановленные виды для конфигурации конкретных связей. Можно создать также связь неопределённого вида.
+
+За специфические операции со связью Pair отвечает одноименная секция, набор команд которой описан ниже.
+
+*HELP* (сокращенно - ?) - Выдает список доступных команд
+| PAIR HELP
+
+*KIND* (сокращенное - K) - Зарегистрировать вид связи
+| PAIR KIND {Имя вида связи}]
+
+*LINK* (сокращенное - L) - Создание связи между объектами
+| PAIR LINK {Имя 1} {Имя 2} [{Вид связи}]
+
+*COLOR* (сокращенное - C) - Установить цвет отображения конкретной связи или вида связи
+|COLOR {вид связи} {название цвета}|Установить цвет вида связи по названию: RED, GREEN, BLUE|
+|COLOR {вид связи} RGB {R-индекс}:{G-индекс}:{B-индекс}|Установить цвет вида связи по RGB-компонентам|
+|COLOR {имя 1} {имя 2} {название цвета}|Установить цвет связи по названию: RED, GREEN, BLUE|
+|COLOR {имя 1} {имя 2} {R-индекс}:{G-индекс}:{B-индекс}|Установить цвет связи по RGB-компонентам|
+
+** Примеры
+
+Тестовый командный файл: Objects.crowd
+
+Пример фрагмента командного файла, описывающего установление связей
+#+BEGIN_EXAMPLE 
+human cr man1 cube
+human cr woman1 cone
+human cr boy2 cube
+human cr girl2 cone
+human cr boy3 cube
+human cr girl3 cone
+
+man1 color green
+girl3 color blue
+
+pair kind married
+pair kind parent
+pair kind friend
+
+pair color married green
+pair color parent blue
+
+pair link man1 woman1 married
+pair link woman1 boy2 parent
+pair link man1 boy2 parent
+pair link woman1 girl2 parent
+pair link man1 girl2 parent
+pair link boy2 boy3 friend
+pair link girl2 girl3 friend
+
+pair link boy2 girl3 friend
+pair color boy2 girl3 rgb 0:255:255
+#+END_EXAMPLE

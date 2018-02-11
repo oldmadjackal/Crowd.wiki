@@ -8,6 +8,8 @@
 *RING* (сокращенное - R) - Все объекты выстраиваются кольцом. Масштаб сцены автоматически настраивается на то, чтобы отобразить всё кольцо.
 | VIEW RING
 
+[[https://github.com/oldmadjackal/Crowd/blob/master/Doc/Wiki/UI_Task_View_1.png]]
+
 ** Примеры
 
 Тестовый командный файл: Objects.crowd

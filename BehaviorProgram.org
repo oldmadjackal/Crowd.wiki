@@ -28,7 +28,7 @@ DCL представляет собой интерпретатор C-подоб�
 |partner|имя "другого" объекта, участвующего в связи|
 Вызов метода имеет следующую структуру:
 
-area.$GetLinks(type_filter, kind_filter, name, role_filter)
+area.GetLinks(type_filter, kind_filter, name, role_filter)
 
 + type_filter - тип связи или пусто в том случае, если фильтр не применяется
 + kind_filter - вид связи или пусто в том случае, если фильтр не применяется
@@ -45,7 +45,7 @@ area.$GetLinks(type_filter, kind_filter, name, role_filter)
                                     }
 #+END_EXAMPLE
 
-**** $Recall
+**** Recall
 Функция. Помещает само-вызов объекта-агента в очередь сообщений.
 
 Recall(kind)
@@ -59,7 +59,3 @@ Recall(kind, wait)
    Recall("Первый вызов") ;
    Recall("Второй вызов", 1) ;
 #+END_EXAMPLE
-
-
-
-

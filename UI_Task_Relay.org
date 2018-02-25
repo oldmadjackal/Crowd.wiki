@@ -47,6 +47,8 @@ RUN (сокращенно - R) - Запуск моделирования
 
 Тестовый командный файл: Relay_1.crowd
 
+[[https://github.com/oldmadjackal/Crowd/blob/master/Doc/Wiki/Relay_1.mp4]]
+
 Фрагмент командного файла
 
 #+BEGIN_EXAMPLE 

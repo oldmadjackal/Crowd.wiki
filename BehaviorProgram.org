@@ -21,8 +21,54 @@ DCL представляет собой интерпретатор C-подоб�
 |$ThisX|Координата X||
 |$ThisY|Координата Y||
 |$ThisZ|Координата Z||
+|StateSave|Считать состояние объекта|[[#stateread][смотри ниже]]|
+|StateRead|Сохранить состояние объекта|[[#statesave][смотри ниже]]|
 |GetLinks|Получение перечня связей по фильтру|[[#getlinks][смотри ниже]]|
 |Recall|Постановка само-вызова в очередь|[[#recall][смотри ниже]]|
+
+**** StateSave
+**** StateRead
+Методы структурной переменной. Данные методы позволяют хранить состояние объекта между обработками сообщений. Методы применяются к структурной переменной, которая может содержать более одной записи. Название переменной, хранящей состояние объекта значения не имеет.
+
+#+BEGIN_EXAMPLE 
+  typedef <data>  {
+                        int  step ;
+                       char  text[128] ;
+                     double  weary ;
+                  } ;
+          <data>  data ;
+
+     data.StateRead() ;
+
+     data.step  = data.step+1 ;
+     data.text <=="Test of string"  ;
+     data.weary = data.step*2 ;
+
+     data.StateSave() ;
+
+return ;
+#+END_EXAMPLE
+
+Пример использования "многослойного" состояния:
+#+BEGIN_EXAMPLE 
+  typedef <data>  {
+                        int  step ;
+                       char  text[128] ;
+                     double  weary ;
+                  } ;
+          <data>  data ;
+
+     data.StateRead() ;
+
+     data[0].step  = data[1].step+1 ;
+     data[0].text <=="Null layer"  ;
+     data[1].text <=="First layer"  ;
+     data[1].weary = data[0].step*2 ;
+
+     data.StateSave() ;
+
+return ;
+#+END_EXAMPLE
 
 **** GetLinks
 Метод структурной переменной. При исполнении метода из перечня связей отбираются те, которые соответствуют заданным фильтрам и заносятся в структурированный массив со следующими полями:

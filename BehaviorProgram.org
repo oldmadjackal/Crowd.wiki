@@ -4,6 +4,10 @@
 
 ** DCL
 DCL представляет собой интерпретатор C-подобного языка. Важным ограничением языка является недопущение переносов строк в пределах одного оператора.
+Общее описание функциональных примитивов языка дано в следующих документах:
+- [[https://github.com/oldmadjackal/Crowd/blob/master/Doc/Wiki/DCL_StandartLibraries.pdf][Стандартные библиотеки]]
+- [[https://github.com/oldmadjackal/Crowd/blob/master/Doc/Wiki/DCL_ObjectMethods.pdf][Стандартные методы комплексных объектов]]
+- [[https://github.com/oldmadjackal/Crowd/blob/master/Doc/Wiki/DCL_Errors.pdf][Описание ошибок]]
 
 - Типовая структура программы поведения
 - Обрабатываемое сообщение

@@ -9,6 +9,7 @@ DCL представляет собой интерпретатор C-подоб�
 - [[https://github.com/oldmadjackal/Crowd/blob/master/Doc/Wiki/DCL_ObjectMethods.pdf][Стандартные методы комплексных объектов]]
 - [[https://github.com/oldmadjackal/Crowd/blob/master/Doc/Wiki/DCL_Errors.pdf][Описание ошибок]]
 
+Далее описание поделено на следующие разделы:
 - Типовая структура программы поведения
 - Обрабатываемое сообщение
 - Объект-агент, от имени которого исполняется программа

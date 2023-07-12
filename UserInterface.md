@@ -7,11 +7,13 @@
 
 ## Объекты
 * [Объект Human - человек, общая модель](UI_Object_Human)
+* [Объект External - внешняя модель](UI_Object_External)
 * [Программа поведения](BehaviorProgram)
 
 ## Связи и сообщения
 * [Связь Pair - прямая двунаправленная](UI_Link_Pair)
 * [Сообщение Contact - базовое направленное сообщение](UI_Message_Contact)
+* [Сообщение Broadcast - базовое широковещательное сообщение](UI_Message_Broadcast)
 
 ## Задачи
 * [Задача View - формирование визуального представления](UI_Task_View)

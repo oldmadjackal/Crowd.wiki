@@ -106,13 +106,13 @@
 
 Описание каждого ответа имеет следующую структуру:
 
-{"msgId":"<Имя сообщения, на которое дается ответ>","data":"<Данные ответа>"}
+{"sender":"<Имя отправителя сообщения, на которое дается ответ>","msgId":"<Имя сообщения, на которое дается ответ>","data":"<Данные ответа>"}
 
 Например:
 #+BEGIN_EXAMPLE 
 "name":"strateg","t":"3","x":"-4","y":"0","z":"0.00",
 "commands":[ {"command":"sendmessage","name":"starteg1-1","type":"Contact","kind":"Info","recipient":"sender1","info":"spectr:1,0.7,-0.5","delay":"0"} ],
-"callback":[ {"msgId":"sender1-00023","data":"Success"} ]
+"callback":[ {"sender":"sender1",{"msgId":"sender1-00023","data":"Success"} ]
 #+END_EXAMPLE
 
 ** Интерфейс REST JSON API

@@ -76,7 +76,7 @@
 
 Описание каждого ответа (на сообщение) имеет следующую структуру:
 
-{ "sender":"<Имя отправителя>", "msgId":"<Имя сообщения, на которое дается ответ>", "data":"<Данные ответа>" }
+{ "sender":"<Имя отправителя>", "msgId":"<Имя сообщения, на которое дается ответ>", "info":"<Данные ответа>" }
 
 Например:
 #+BEGIN_EXAMPLE 
@@ -88,8 +88,8 @@
 ,{ "event":"message", "sender":"sender2", "receiver":"", "type":"Broadcast", "kind":"SPECTR", "name":"info_2_8","info":"0.4,0.8,-1" }
 ],
 "callback":[
- { "sender":"sender1", "msgId":"strateg-SURVEY-12-00089", "data":"1,0,0,-0.5,0,0.5" }
-,{ "sender":"sender2", "msgId":"strateg-SURVEY-12-00089", "data":"0,-0.5,1,0,0,0.5" }
+ { "sender":"sender1", "msgId":"strateg-SURVEY-12-00089", "info":"1,0,0,-0.5,0,0.5" }
+,{ "sender":"sender2", "msgId":"strateg-SURVEY-12-00089", "info":"0,-0.5,1,0,0,0.5" }
 ]
 }
 #+END_EXAMPLE
@@ -106,13 +106,13 @@
 
 Описание каждого ответа имеет следующую структуру:
 
-{"sender":"<Имя отправителя сообщения, на которое дается ответ>","msgId":"<Имя сообщения, на которое дается ответ>","data":"<Данные ответа>"}
+{"sender":"<Имя отправителя сообщения, на которое дается ответ>","msgId":"<Имя сообщения, на которое дается ответ>","info":"<Данные ответа>"}
 
 Например:
 #+BEGIN_EXAMPLE 
 "name":"strateg","t":"3","x":"-4","y":"0","z":"0.00",
 "commands":[ {"command":"sendmessage","name":"starteg1-1","type":"Contact","kind":"Info","recipient":"sender1","info":"spectr:1,0.7,-0.5","delay":"0"} ],
-"callback":[ {"sender":"sender1",{"msgId":"sender1-00023","data":"Success"} ]
+"callback":[ {"sender":"sender1",{"msgId":"sender1-00023","info":"Success"} ]
 #+END_EXAMPLE
 
 ** Интерфейс REST JSON API

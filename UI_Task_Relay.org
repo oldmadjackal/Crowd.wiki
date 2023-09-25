@@ -114,5 +114,6 @@ relay prepare call 0
 
 time 0.1
 
+relay srand 999
 relay run
 #+END_EXAMPLE
